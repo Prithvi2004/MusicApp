@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "album-1",
+      "description": "Future Nostalgia Album Art",
+      "imageUrl": "https://images.unsplash.com/photo-1644855640845-ab57a047320e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbGJ1bSUyMGNvdmVyfGVufDB8fHx8MTc2MzM5NzMyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "album cover"
+    },
+    {
+      "id": "album-2",
+      "description": "After Hours Album Art",
+      "imageUrl": "https://images.unsplash.com/photo-1611506420749-9cbb8e5a1057?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhbGJ1bSUyMGNvdmVyfGVufDB8fHx8MTc2MzM5NzMyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "album cover"
+    },
+    {
+      "id": "playlist-1",
+      "description": "Cyberpunk Dreams Playlist Art",
+      "imageUrl": "https://images.unsplash.com/photo-1683321201755-67c6f575a3bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmdXR1cmlzdGljJTIwY2l0eXNjYXBlfGVufDB8fHx8MTc2MzQzMzc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic cityscape"
+    },
+    {
+      "id": "playlist-2",
+      "description": "Midnight Drive Playlist Art",
+      "imageUrl": "https://images.unsplash.com/photo-1623346483743-b968a27ed34c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBuaWdodHxlbnwwfHx8fDE3NjM0MTk1NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car night"
+    }
+  ]
+}
